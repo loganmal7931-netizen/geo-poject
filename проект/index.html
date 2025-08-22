@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Гео‑Фотокарта — MVP</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="map"></div>
+
+  <div class="controls">
+    <button id="locateBtn" title="Показать моё местоположение">📍 Мое место</button>
+    <button id="shootBtn" title="Сделать снимок с камеры">📸 Сделать фото</button>
+  </div>
+
+  <!-- Камера (модалка) -->
+  <div id="cameraModal" class="modal hidden">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Снимок с камеры</h3>
+        <button id="closeModal" class="icon-btn" title="Закрыть">✖</button>
+      </div>
+      <video id="cameraVideo" autoplay playsinline></video>
+      <div class="modal-actions">
+        <button id="captureBtn">Сфоткать</button>
+      </div>
+      <p class="tip">Совет: держи телефон горизонтально для широкого кадра</p>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="./script.js"></script>
+</body>
+</html>
